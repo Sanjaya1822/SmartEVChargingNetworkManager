@@ -1,0 +1,7 @@
+target/
+.idea/
+.vscode/
+*.iml
+db.properties
+*.log
+.github/modernize/
